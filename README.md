@@ -56,6 +56,7 @@ Pull data from watches and bands.
 - [cyberjunky/python-garminconnect](https://github.com/cyberjunky/python-garminconnect) ![stars](https://img.shields.io/github/stars/cyberjunky/python-garminconnect?style=flat&label=%E2%98%85) - Python wrapper for the Garmin Connect API. _(MIT)_
 - [tcgoetz/GarminDB](https://github.com/tcgoetz/GarminDB) ![stars](https://img.shields.io/github/stars/tcgoetz/GarminDB?style=flat&label=%E2%98%85) - Download and parse Garmin health and activity data into SQLite. _(GPL-2.0)_
 - [the-momentum/open-wearables](https://github.com/the-momentum/open-wearables) ![stars](https://img.shields.io/github/stars/the-momentum/open-wearables?style=flat&label=%E2%98%85) - Open-source platform that unifies wearable data from many providers. _(MIT)_
+- [Gymfuse](https://gymfuse.app) - Desktop app that syncs gym machine data (Bluetooth/ANT+) to Strava, Garmin Connect, Zwift, and Apple Health.
 
 ## Running, cycling and routes
 
