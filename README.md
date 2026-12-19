@@ -71,6 +71,7 @@ Training logs and GPX tools.
 
 Build routines and notice patterns.
 
+- [carrabre/coffee-to-matcha-21-day-taper](https://github.com/carrabre/coffee-to-matcha-21-day-taper) ![stars](https://img.shields.io/github/stars/carrabre/coffee-to-matcha-21-day-taper?style=flat&label=%E2%98%85) - Printable 21-day coffee-to-matcha caffeine taper PDF tracker, visual checklist, and USDA/MEXT/MAFF caffeine reference CSV (by the author). _(CC-BY-4.0)_
 - [glanceapp/glance](https://github.com/glanceapp/glance) ![stars](https://img.shields.io/github/stars/glanceapp/glance?style=flat&label=%E2%98%85) - Self-hosted dashboard for feeds and personal info. _(AGPL-3.0)_
 - [HabitRPG/habitica](https://github.com/HabitRPG/habitica) ![stars](https://img.shields.io/github/stars/HabitRPG/habitica?style=flat&label=%E2%98%85) - Habit-building and productivity app that treats life like a game. _(check repo)_
 - [iSoron/uhabits](https://github.com/iSoron/uhabits) ![stars](https://img.shields.io/github/stars/iSoron/uhabits?style=flat&label=%E2%98%85) - Habit tracker for Android that helps you build good habits. _(GPL-3.0)_

@@ -198,5 +198,13 @@
     "license": "Unlicense",
     "verified": "2026-10-18",
     "last_commit": "2026-09-27"
+  },
+  {
+    "repo": "carrabre/coffee-to-matcha-21-day-taper",
+    "category": "habit",
+    "description": "Printable 21-day coffee-to-matcha caffeine taper PDF tracker, visual checklist, and USDA/MEXT/MAFF caffeine reference CSV (by the author).",
+    "license": "CC-BY-4.0",
+    "verified": "2026-12-19",
+    "last_commit": "2026-12-18"
   }
 ]
