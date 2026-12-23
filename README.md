@@ -87,6 +87,7 @@ Models for form and plans. Not medical advice.
 FHIR and health data tooling.
 
 - [hapifhir/hapi-fhir](https://github.com/hapifhir/hapi-fhir) ![stars](https://img.shields.io/github/stars/hapifhir/hapi-fhir?style=flat&label=%E2%98%85) - Java implementation of the FHIR standard. _(Apache-2.0)_
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) ![stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=flat&label=%E2%98%85) - Multilingual evidence-based medical reference, 60 browser-private clinical tools, 52 health quizzes, and read-only MCP server; educational only, Zero-PHI (by the author). _(CC-BY-4.0)_
 - [medplum/medplum](https://github.com/medplum/medplum) ![stars](https://img.shields.io/github/stars/medplum/medplum?style=flat&label=%E2%98%85) - Open-source healthcare developer platform built on FHIR. _(Apache-2.0)_
 - [openmrs/openmrs-core](https://github.com/openmrs/openmrs-core) ![stars](https://img.shields.io/github/stars/openmrs/openmrs-core?style=flat&label=%E2%98%85) - Open-source medical record system platform. _(check repo)_
 - [smart-on-fhir/client-py](https://github.com/smart-on-fhir/client-py) ![stars](https://img.shields.io/github/stars/smart-on-fhir/client-py?style=flat&label=%E2%98%85) - Python client for FHIR servers. _(check repo)_

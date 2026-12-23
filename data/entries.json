@@ -24,6 +24,14 @@
     "last_commit": "2026-10-17"
   },
   {
+    "repo": "healthvietnam/healthvietnam.com",
+    "category": "clinical",
+    "description": "Multilingual evidence-based medical reference, 60 browser-private clinical tools, 52 health quizzes, and read-only MCP server; educational only, Zero-PHI (by the author).",
+    "license": "CC-BY-4.0",
+    "verified": "2026-12-23",
+    "last_commit": "2026-12-21"
+  },
+  {
     "repo": "medplum/medplum",
     "category": "clinical",
     "description": "Open-source healthcare developer platform built on FHIR.",

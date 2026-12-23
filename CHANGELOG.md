@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add `healthvietnam/healthvietnam.com` under Clinical data, terminologies and calculators.
+
 ## 2026-10-18
 
 - First version: 25 verified repos in 7 categories.
